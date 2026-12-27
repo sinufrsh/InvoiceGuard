@@ -1,0 +1,33 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Java / Maven
+**/target/
+*.class
+
+# React / Node
+**/node_modules/
+**/dist/
+
+# Uploaded invoice PDFs
+**/uploads/
+*.pdf
+
+# IDE files
+**/.settings/
+**/.classpath
+**/.project
+**/.idea/
+**/.vscode/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+**/application-local.properties
